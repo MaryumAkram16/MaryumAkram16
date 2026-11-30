@@ -8,6 +8,8 @@ I care about the parts that make AI useful in the real world: **evaluation, secu
 
 Based in Lahore, Pakistan. Open to AI Engineer, Applied AI Engineer, ML Engineer, and AI Product Engineer opportunities.
 
+**Portfolio:** [maryumakram.vercel.app](https://maryumakram.vercel.app/)
+
 ## Flagship projects
 
 | Project | What it demonstrates | Evidence |
@@ -42,9 +44,9 @@ I prefer small, testable system boundaries over opaque AI demos. Every project s
 
 ## Explore my portfolio
 
-- [Portfolio](https://maryumakram16.github.io/maryum-portfolio/)
-- [Work and case studies](https://maryumakram16.github.io/maryum-portfolio/work/)
-- [AI Engineering Principles](https://maryumakram16.github.io/maryum-portfolio/principles)
+- [Portfolio](https://maryumakram.vercel.app/)
+- [Work and case studies](https://maryumakram.vercel.app/work)
+- [AI Engineering Principles](https://maryumakram.vercel.app/principles)
 - [LinkedIn](https://www.linkedin.com/in/maryumakram/)
 
 ## Currently improving
